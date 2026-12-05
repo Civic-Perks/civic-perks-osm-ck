@@ -1,0 +1,38 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "CK",
+  "name": "Cook Islands"
+ },
+ "at": "2026-12-05T09:42:41Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 537,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 537,
+   "bytes": 42771
+  }
+ ],
+ "bytes": 42771,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 89,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 89,
+    "bytes": 6427
+   }
+  ],
+  "bytes": 6427,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-ck",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
